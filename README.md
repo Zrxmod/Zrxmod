@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ayaan ZRX - Android Developer and Reverse Engineer" />
+  <img src="header.svg" width="100%" alt="Ayaan ZRX - Android Developer and Reverse Engineer" />
 </p>
 
 <p align="center">
@@ -8,13 +8,13 @@
   <img src="https://komarev.com/ghpvc/?username=Zrxmod&style=for-the-badge&color=0d1117&label=VISITORS" alt="Profile visitors" />
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## About
 
 I'm an independent Android developer and reverse engineer. I build developer and security tools under the **ZRX** brand, with a focus on APK analysis, deobfuscation and hardening my own apps.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## Featured Projects
 
@@ -41,7 +41,7 @@ I'm an independent Android developer and reverse engineer. I build developer and
   </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## Tech Stack
 
@@ -49,7 +49,7 @@ I'm an independent Android developer and reverse engineer. I build developer and
   <img src="https://skillicons.dev/icons?i=kotlin,java,c,cpp,py,dart,flutter,androidstudio,firebase,linux,git,github&perline=6&theme=dark" alt="Kotlin, Java, C, C++, Python, Dart, Flutter, Android Studio, Firebase, Linux, Git, GitHub" />
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="divider.svg" width="100%" alt="" />
 
 ## GitHub Analytics
 
